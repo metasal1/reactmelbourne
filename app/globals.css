@@ -194,6 +194,47 @@ h1 .underline::after {
   transform: skew(-10deg);
 }
 
+.hero h1 {
+  line-height: 1.02;
+  margin-bottom: 14px;
+}
+
+.hero-tagline {
+  font-family: var(--font-fraunces), serif;
+  font-weight: 500;
+  font-size: clamp(22px, 3.2vw, 36px);
+  line-height: 1.25;
+  letter-spacing: 0;
+  margin: 0 0 32px;
+  max-width: 18em;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.28s forwards;
+}
+
+.hero-tagline em {
+  font-style: italic;
+  color: var(--cyan);
+  font-weight: 400;
+  padding-right: 0.12em;
+}
+
+.hero-tagline .underline {
+  position: relative;
+  display: inline;
+}
+
+.hero-tagline .underline::after {
+  content: '';
+  position: absolute;
+  bottom: 1px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--accent);
+  z-index: -1;
+  transform: skew(-10deg);
+}
+
 .hero-sub {
   font-size: 19px;
   color: var(--ink-dim);

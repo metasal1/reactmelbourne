@@ -3,13 +3,13 @@ export function Hero() {
     <section className="hero">
       <div>
         <div className="hero-label mono">Since 2015 · Melbourne, AU</div>
-        <h1>
-          React,
-          <br />
+        <h1>{"Melbourne's React meetup"}</h1>
+        <p className="hero-tagline">
+          {"React, "}
           <em>rendered</em>
-          <br />
+          {" "}
           <span className="underline">in Melbourne.</span>
-        </h1>
+        </p>
         <p className="hero-sub">
           A meetup for people building with React, React Native, and the sprawling JavaScript universe around them. Real talks from real engineers. Pizza. Drinks. The occasional production horror story.
         </p>
