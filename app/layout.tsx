@@ -17,11 +17,11 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "React Melbourne — JavaScript meetup for devs building real things",
+    default: "React Meetup Melbourne | Quarterly Talks",
     template: "%s · React Melbourne",
   },
   description:
-    "Melbourne's React community. 6,070 members. Quarterly meetups covering React, React Native, performance, architecture, and the hard-won lessons in between.",
+    "React meetup Melbourne: quarterly talks on React, React Native, performance and architecture. 6,281 members.",
   metadataBase: new URL("https://reactmelbourne.com"),
   applicationName: "React Melbourne",
   keywords: [
